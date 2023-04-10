@@ -13,16 +13,16 @@ Welcome to the Water-level-and-flow-sensors wiki!
 * For this project I had to spend a lot of time investigating how to use external interrupts for the water flow sensor and Analogue to Digital conversion to read water level sensor. In order to read the water level sensor, I had to configure the ATmega328P interrupt to be triggered by rising edges of output signal. In order to convert the output signal into a useable metric we have to count how many rising edges there are within a time period. To accomplish this, I simply turn on interrupts for a single second and recording how many rising edges there were in that second. After that I would multiple the count by 60 and then divide by tube diameter constant to get a liter per hour metric. For the water level sensor, I convert the outputted analogue value to a 10 bit ADC value. I then use this ADC value to calculate a rough estimate of the water level percentage. The reason why I estimated the percentages is that the sensor values were very sensitive and would sometimes jump around due to water sticking to he sensor. 
 
 # Import Pin Layouts 
-LCD_D4		B2 Arduino 10
-LCD_D5		B3 Arduino 9 
-LCD_D6		B4 Arduino 8  
-LCD_D7		B5 Arduino 7 
-LCD_RS		D7 Arduino 13 
-LCD_RW		B0 Arduino 11 
-LCD_EN		B1 Arduino 12
+- LCD_D4		B2 Arduino 10
+- LCD_D5		B3 Arduino 9 
+- LCD_D6		B4 Arduino 8  
+- LCD_D7		B5 Arduino 7 
+- LCD_RS		D7 Arduino 13 
+- LCD_RW		B0 Arduino 11 
+- LCD_EN		B1 Arduino 12
 
-Water Flow      C3 Arduino 3
+- Water Flow      C3 Arduino 3
   
-Water Level     C0 Arduino Analog 0
+- Water Level     C0 Arduino Analog 0
 
 
